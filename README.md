@@ -115,6 +115,6 @@ This project is released under the [MIT License](LICENSE).
 
 **Taufiq Zahan Tushar**  
 🎓 BSc in CSE, Green University of Bangladesh  
-📧 Email: [taufiq.tushar@example.com](mailto:toufiqtushar99@gmail.comm)
-🔗 LinkedIn: [linkedin.com/in/irfan-ferdous-siam](https://www.linkedin.com/in/toufiq-zahan-tushar/) 
-💻 GitHub: [github.com/IrfanTech-X](https://github.com/ToufiqTushar)
+📧 Email: [toufiqtushar99@gmail.com](mailto:toufiqtushar99@gmail.com)  
+🔗 LinkedIn: [linkedin.com/in/toufiq-zahan-tushar](https://www.linkedin.com/in/toufiq-zahan-tushar)  
+💻 GitHub: [github.com/ToufiqTushar](https://github.com/ToufiqTushar)
